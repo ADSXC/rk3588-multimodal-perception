@@ -1,0 +1,52 @@
+# Build outputs
+/build/
+/build_*/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Generated binaries and libraries
+*.so
+*.so.*
+*.a
+*.o
+*.elf
+*.bin
+/lib/
+/third_party/
+
+# AI models and datasets
+*.pt
+*.onnx
+*.rknn
+/dataset/
+/datasets/
+/models/
+*.wav
+*.mp3
+*.mp4
+*.avi
+
+# Deployment/NFS outputs
+/deploy/
+/nfs/
+/test_camera/
+
+# Editor settings
+/.vscode/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+core
+core.*
+*.dump
+
+# OS files
+.DS_Store
+Thumbs.db
